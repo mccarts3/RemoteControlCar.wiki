@@ -9,9 +9,20 @@ The joystick module was actually included in a starter kit that I received, and 
 As seen above, the joystick runs off 5V power from the Arduino.  Other pins the module uses is a GND pin, a digital pin for the click of the joystick, and two analog pins for X/Y input.  
 
 #Body
+### Bluefruit EZ-Link ($22.50)
+The Bluefruit EZ-Link is the core of the body of the RC car.  This bluetooth tool is used to both transmit and receive data using the serial port, and has been built to be as easy-to-use as possible.  The baud rate of this device is configured on the fly depending on the baud rate of whatever is transmitting to it.  
+
+![Bluefruit EZ-Link](https://cdn-learn.adafruit.com/assets/assets/000/019/397/medium800/adafruit_products_1588-00.jpg?1409766208)
+
 ### DC Motors ($2.95 each)
 asdf
 
 ### H-bridge ($3.95)
 The H-bridge is used 
 ![H-bridge](http://cdn1.bigcommerce.com/server800/a8995/products/205/images/412/L298StepperController__79861.1342485907.1280.1280.jpg?c=2)
+
+#Total Cost
+ *   **Item**      *  **Quantity**  *  **Cost/part**  *  **Total Cost** *
+ * Arduino Uno *     2      *    $22.95   *    $45.90   *  
+ *  Joystick   *     1      *    $8.14    *    $8.14    *
+ *  Bluefruit  *
