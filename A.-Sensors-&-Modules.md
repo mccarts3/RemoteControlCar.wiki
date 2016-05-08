@@ -14,6 +14,12 @@ The Bluefruit EZ-Link is the core of the body of the RC car.  This bluetooth too
 
 ![Bluefruit EZ-Link](https://cdn-learn.adafruit.com/assets/assets/000/019/397/medium800/adafruit_products_1588-00.jpg?1409766208)
 
+This module is capable of both receiving information from another bluetooth device, or transmitting data to another device.  For the purpose of my RC car, I only used it to receive data from the computer based off the joystick module above. The circuit for such a device 
+
+![Bluefruit Circuit](https://cdn-learn.adafruit.com/assets/assets/000/012/314/medium800/adafruit_products_1588arduino_LRG.jpg?1384803485)
+
+
+
 ### DC Motors ($2.95 each)
 asdf
 
