@@ -40,4 +40,4 @@ My project also included several miscellaneous items that are commonly found or 
 #Total Cost
 ![](http://i.imgur.com/ckNXGTo.png)
 
-###[Next Page](https://github.com/mccarts3/RemoteControlCar/wiki/B.-The-Controller-Circuit)
+###[Next Page](https://github.com/mccarts3/RemoteControlCar/wiki/B.-The-Controller)
