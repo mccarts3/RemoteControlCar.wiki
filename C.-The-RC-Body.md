@@ -30,7 +30,28 @@ The LEDs were one of the easiest part of this project to get working.  Using a b
       } 
     }
 
-The motors on the other hand were much more difficult.  These values weren't boolean on/off. Instead, once the values were being read and being sent to the motors, a lot of fine-tuning and debugging was spent to make the motors move how I actually wanted.  The motors were not moving exactly how I wanted at first, but at least were moving. Many hours were spent modifying the code and the car so that the motors would output consistently and at the correct speed/direction.
+The motors on the other hand were much more difficult.  These values weren't boolean on/off. Instead, once the values were being read and being sent to the motors, a lot of fine-tuning and debugging was spent to make the motors move how I actually wanted.  The motors were not moving exactly how I wanted at first, but at least were moving. Many hours were spent modifying the code and the car so that the motors would output consistently and at the correct speed/direction.  Finally, the completed code for the motor output was finished.
+
+    void outputMotors(int s) {
+      if(s == 0) {                // No movement
+        analogWrite(lmotor, 0);
+        analogWrite(rmotor, 0);
+      } else if(s == 1) {         // Turn left
+        analogWrite(lmotor, 75);
+        analogWrite(rmotor, 255);
+      } else if(s == 2) {         // Move forward
+        analogWrite(lmotor, 255);
+        analogWrite(rmotor, 255);
+      } else if(s == 3) {         // Turn right
+        analogWrite(lmotor, 255);
+        analogWrite(rmotor, 75);
+      } else {
+        analogWrite(lmotor, 0);
+        analogWrite(rmotor, 0);
+      }
+    }
+
+The finished circuit and body of the RC car is shown below:
 
 *Picture of finished circuit here?*
 
