@@ -25,7 +25,7 @@ asdf
 
 ### H-bridge ($3.95)
 The H-bridge is used 
-![H-bridge](http://cdn1.bigcommerce.com/server800/a8995/products/205/images/412/L298StepperController__79861.1342485907.1280.1280.jpg?c=2)
+![H-bridge](http://www.fut-electronics.com/wp-content/uploads/2015/11/L298N_Motor_Driver_Connections.jpg)
 
 #Total Cost
  *   **Item**      *  **Quantity**  *  **Cost/part**  *  **Total Cost** *
