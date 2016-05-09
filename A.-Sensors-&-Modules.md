@@ -28,7 +28,4 @@ The H-bridge is used
 ![H-bridge](http://www.fut-electronics.com/wp-content/uploads/2015/11/L298N_Motor_Driver_Connections.jpg)
 
 #Total Cost
- *   **Item**      *  **Quantity**  *  **Cost/part**  *  **Total Cost** *
- * Arduino Uno *     2      *    $22.95   *    $45.90   *  
- *  Joystick   *     1      *    $8.14    *    $8.14    *
- *  Bluefruit  *
+![](http://i.imgur.com/ckNXGTo.png)
