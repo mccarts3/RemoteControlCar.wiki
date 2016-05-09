@@ -1,3 +1,7 @@
-asdf
+As of now, I am somewhat dissatisfied with the result of my project.  I wasn't able to entirely get the motors working how I wanted them to.  I was able to get the motors working at a 5V DC output, but the use of the H-Bridge complicated the circuit and I was unable to get the motors working correctly with that module. 
+
+Another major issue with this project was the RC car frame.  I ran out of money at the end of the semester and had trouble buying parts for the car frame.  Instead, I resorted to scrounging for parts, mainly wheels.  I had some that were too small and the bottom of the car would scrape the ground.  Others I only had one pair of the wheels so the front would be a different style.  Finally, since the DC motors consisted of a spinning, smooth rod, attaching the motors proved to be a very difficult problem.  Either the wheels wouldn't stick to the motor, or the wheels would be inconsistent with the other motor/wheel combination.
+
+The future of this project is bright, though.  With more money over this summer, I can fund my search for a higher quality car frame and for wheels that attach well with my DC motor.  I could also look at motors that use a full 12 V capability of the H-Bridge.  That would be much more powerful than the 5V DC toy motors I am currently using for my project.  Making a frame for the controller is also a priority, as holding a loose joystick is a little uncomfortable.  Also, having another bluetooth module on the controller would eliminate the need to have the controller Arduino be connected to a laptop.  Instead, the controller would be completely mobile, just like the RC cars sold in stores today.
 
 ###[Next Page](https://github.com/mccarts3/RemoteControlCar/wiki/F.-References)
