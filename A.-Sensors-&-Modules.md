@@ -30,4 +30,4 @@ The H-bridge is used
 #Total Cost
 ![](http://i.imgur.com/ckNXGTo.png)
 
-[####Next Page](https://github.com/mccarts3/RemoteControlCar/wiki/B.-The-Controller-Circuit)
+####[Next Page](https://github.com/mccarts3/RemoteControlCar/wiki/B.-The-Controller-Circuit)
