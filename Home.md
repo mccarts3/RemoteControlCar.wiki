@@ -2,6 +2,6 @@ This is the wiki page for my ECE387 final project.  For my final project, I crea
 
 All Arduino code mentioned/linked in this wiki was written by me for the purposes of this project.
 
-*Final picture here?*
+![Finished car](http://i.imgur.com/wsZqtDs.jpg)
 
 ###[Next Page](https://github.com/mccarts3/RemoteControlCar/wiki/A.-Sensors-&-Modules)
