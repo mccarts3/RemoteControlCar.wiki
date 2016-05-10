@@ -32,7 +32,9 @@ An H-bridge like the one shown below is used as a motor driver that gives DC mot
 
 ![H-bridge](http://www.fut-electronics.com/wp-content/uploads/2015/11/L298N_Motor_Driver_Connections.jpg)
 
-Also included near the front is power input including +5V, +12V, and GND.  To the right of that is where the H-bridge connects to the Arduino. This connection will be outputted in the Arduino code, to the h-bridge, and subsequently the DC motors.
+Also included near the front is power input including +5V, +12V, and GND.  To the right of that is where the H-bridge connects to the Arduino. This connection will be outputted in the Arduino code, to the h-bridge, and subsequently the DC motors.  
+
+For my final demo, I removed the H-Bridge because of complications making it work.  I plan on including this feature in my future work with this project.
 
 ### Miscellaneous (~$1.00)
 My project also included several miscellaneous items that are commonly found or are very cheap.  For instance, the body of my car included two yellow LEDs that acted as headlights.  LEDs allow current in one direction, from the anode to the cathode.  To use the LED safely, I had to use two 270 Ohm Resistors that cost several cents total to produce. This limited the current to the LED so it would not burn out.  Finally, assorted wires were used to connect the entire circuit together. The cost of these wires were also very minimal.
