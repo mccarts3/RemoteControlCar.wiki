@@ -2,6 +2,6 @@ As of right now, I am able to communicate via Bluetooth to turn the LEDs on and 
 
 I was also able to get the DC motors outputting using PWM, but could not establish the output correctly when using the H-bridge.  My lack of experience with the H-bridge is most likely stopping me from using it correctly.
 
-**Video goes here**
+**[Link to Video Demo](https://youtu.be/nN9FOXuqTYc)**
 
 ###[Next Page](https://github.com/mccarts3/RemoteControlCar/wiki/E.-Conclusions-&-Future)
