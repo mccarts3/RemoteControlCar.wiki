@@ -57,4 +57,4 @@ The finished circuit and body of the RC car is shown below:
 
 The entire code for the RC body circuit can be found [here](https://github.com/mccarts3/RemoteControlCar/blob/master/RCbody/RCbody.ino).
 
-###[Next Page](https://github.com/mccarts3/RemoteControlCar/wiki/D.-Results)
+###[Next Page](https://github.com/mccarts3/RemoteControlCar/wiki/D.-Results-&-Issues)
