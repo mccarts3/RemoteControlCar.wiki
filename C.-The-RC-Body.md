@@ -7,7 +7,7 @@ For this circuit, the input will obviously be the Bluefruit EZ-Link.  Following 
 Some of the outputs for this circuit include two distinct LEDs using pins 4 and 7 on the Arduino Uno.  The other outputs are the 6 and 11 PWM pins for controlling the two DC motors via the H-bridge.  Despite having 4 outputs, the Bluefruit EZ-Link only had to receive one byte of information to control the circuit.  An int called driveState (like the controller code) was read by the Bluetooth via the Serial port. Whether or not this number was greater than 10 determined if the joystick had been clicked and the ledState variable needed to be changed.  From there, method calls for both the LEDs and motors outputted the correct information.
 
     //Read bluetooth values
-    driveState = Serial.read();
+    driveState = (int)Serial.read();
   
     if(driveState >= 10)
       ledState = !ledState;
